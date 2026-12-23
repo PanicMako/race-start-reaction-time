@@ -11,4 +11,11 @@ These 3D models are used under [CC BY 4.0](https://creativecommons.org/licenses/
 
 The MotoGP bike and its rider were modelled from scratch, by eye from photos and from [FG's Ducati GP23](https://sketchfab.com/3d-models/ducati-gp23-f1cd771c3026468fa7b68e08ab4cd5a8). None of that model's files are used.
 
+## The tracks
+
+- **Spa-Francorchamps:** photos from [Service public de Wallonie, Orthophotos 2026 Printemps](https://geodata.wallonie.be/id/0757bc5d-d918-47f4-8e70-8600c9286be5), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and recoloured. Heights from the same service.
+- **Circuit of the Americas:** photos from the Texas Geographic Information Office and the U.S. Geological Survey, both free to use. Heights from the U.S. Geological Survey.
+- **Track maps:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+- **Trees:** [Poly Haven](https://polyhaven.com/models), free to use.
+
 Team, sponsor and maker names belong to their owners. They appear here because this is a fan project.
