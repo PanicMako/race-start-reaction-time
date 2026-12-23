@@ -1,69 +1,48 @@
-# F1 Race Start Reaction Time
+# Race to Reaction
 
-🏎️ Think you've got F1-level reflexes? 👀 Prove it!
+Five red lights, one green. How quick are you off the line?
 
-This web app tests how quick you are off the grid 🟢💨
+Pick an F1 car, a Le Mans car or a MotoGP bike. It does a burnout, rolls up to the grid and waits for the lights. The moment they turn green, press and hold anywhere. You get your reaction time to a thousandth of a second, and then you drive.
 
-## 🚦 How It Works
+![An F1 car on the grid at night](public/share.jpg)
 
-- Wait for the 5 red lights to light up 🔴🔴🔴🔴🔴
-- Get ready... get set... GO when the green light flashes 🟢
-- Tap or click as fast as you can
-- Compete against bots with random reaction times 🤖
-- Final scoreboard = flex time 😎
+## How it works
 
-## 🧠 Features
+1. Press **Start**. Skip the burnout with a click if you're in a hurry.
+2. Five red lights come on, one by one. The wait after the fifth is random.
+3. They turn green. Press and hold anywhere, or hold Space.
+4. Go too early and you do it again.
 
-- 🔁 Randomized green light timing (no cheating 👀)
-- 🤖 AI opponents with realistic reflexes
-- 🏆 Leaderboard with reaction times
-- 📱 Mobile & Desktop friendly
-- 🚫 Jump start = instant DQ (just like real F1)
+| Your time | Level |
+|---|---|
+| Under 0.200 s | F1 |
+| Under 0.300 s | F2 |
+| Under 0.400 s | F3 |
+| Under 0.500 s | Amateur |
 
-## 🚀 Live Demo
+**Challenge a friend** makes a link with your time in it, like `/?beat=243&car=gp`.
 
-**[Play Now!](https://f1reactiontester.vercel.app)** - Test your F1 reaction speed
-
-## 🛠️ Tech Stack
-
-- Next.js 14 with TypeScript
-- Tailwind CSS for styling
-- React components with modern UI
-- Vercel deployment
-
-## 📦 Local Development
+## Run it
 
 ```bash
-# Clone the repository
-git clone https://github.com/mxyxyz9/race-start-reaction-time.git
-cd race-start-reaction-time
-
-# Install dependencies
 npm install
-
-# Run development server
 npm run dev
 ```
 
-## 🎯 Game Rules
+It's plain JavaScript with [three.js](https://threejs.org), [GSAP](https://gsap.com) and [Vite](https://vite.dev). Nothing is sent anywhere, and your best time stays in your browser.
 
-1. **Wait for the lights**: Don't jump the start!
-2. **React quickly**: Click as soon as you see green
-3. **Beat the bots**: Compare your time against AI drivers
-4. **No false starts**: Jumping early results in disqualification
+| File | What it does |
+|---|---|
+| `src/main.js` | The page: picking a car, dragging, keys and the share link |
+| `src/race.js` | The lights, the timing and the result |
+| `src/stage.js` | The 3D stage: cars, cameras, the burnout film and the drive |
+| `src/showrooms.js` | The racetrack and the tunnel |
+| `src/rider.js` | The MotoGP rider, bent into each riding pose |
+| `src/cockpit.js` | The steering wheel and the dashboards |
+| `src/smoke.js` | Tyre smoke |
 
-## 📊 Scoring
+The first version, made with Next.js, is still on the [`main`](https://github.com/PanicMako/race-start-reaction-time/tree/main) branch.
 
-- **Perfect Start**: < 200ms (F1 Pro level)
-- **Great Start**: 200-300ms (F2 level)
-- **Good Start**: 300-400ms (F3 level)
-- **Average**: 400-500ms (Amateur)
-- **Needs Practice**: > 500ms
+## Credits
 
-## 🤝 Contributing
-
-Feel free to submit issues and pull requests to improve the game!
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+See [CREDITS.md](CREDITS.md). This is a fan project. It isn't connected to any team, rider, sponsor or championship.
